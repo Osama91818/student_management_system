@@ -1,8 +1,12 @@
 # ------------------ STUDENT DATA ------------------
 students = [
-    {"id": "101", "name": "Alice Johnson", "grade": "Grade 7"},
-    {"id": "102", "name": "Mark Santos", "grade": "Grade 8"},
-    {"id": "103", "name": "Jenny Cruz", "grade": "Grade 7"},
+    {"id": "101", "name": "Munawwer Khalil", "grade": "Grade 7"},
+    {"id": "102", "name": "Maryam Owais", "grade": "Grade 8"},
+    {"id": "103", "name": "Osama Jamal", "grade": "Grade 7"},
+    {"id": "104", "name": "Noor ul Ain", "grade": "Grade 7"},
+    {"id": "103", "name": "Muhammad Taimoor", "grade": "Grade 7"},
+    {"id": "103", "name": "Shama Aftab", "grade": "Grade 7"},
+    {"id": "103", "name": "Khursheed Ahmed", "grade": "Grade 7"},
 ]   # pre-loaded student records
 
 # ------------------ LOGIN FUNCTION ------------------
